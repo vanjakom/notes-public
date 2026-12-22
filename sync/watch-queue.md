@@ -21,38 +21,6 @@ DONE https://fosdem.org/2026/schedule/track/geospatial/
 DONE https://fosdem.org/2026/schedule/track/python/  
 DONE state of the map 2025 20260309 https://www.youtube.com/@StateoftheMapEurope/  
 
-# #watch #sotm2026 National Mapping and Cadastral agencies (NMCAs) and their relationship with OSM: the example of the German BKG
-https://peertube.openstreetmap.fr/w/jRfbnPG4R9Ndhi3DMBtR7H
-# #watch #sotm2026 MOTIS (open source routing engine)
-https://peertube.openstreetmap.fr/w/1vwwTXfDGrze3XjhzC2jXD
-# #watch #sotm2026 The Power of quality in OpenStreetMap
-https://peertube.openstreetmap.fr/w/cCuu4BW2bYBBtQqaHe6DDX
-# #watch #sotm2026 Construction ahead
-https://peertube.openstreetmap.fr/w/5WnahB9tjxxCvVkZZ6cvSF
-# #watch #sotm2026 Clearance: Quality Proxy for OSM Replication. The Roadmap up to v1.0
-https://peertube.openstreetmap.fr/w/uMfmHvtWgSA4wCFWCAc9Ps
-# #watch #sotm2026 Running OpenStreetMap.org in the Age of AI
-https://peertube.openstreetmap.fr/w/gsbfGLtNzhPkw2uQzBXo3y
-# #watch #sotm2026 Adopt Your Town
-https://peertube.openstreetmap.fr/w/5KdysGkPcJgKG51UM7c6Wg
-# #watch #sotm2026 Upgrading the OSM Front Page
-https://peertube.openstreetmap.fr/w/ebNqFxfD4grCkPTJi5NxYg
-# #watch #sotm2026 OSRM is Back: Revitalizing the OSM-Native Routing Engine
-https://peertube.openstreetmap.fr/w/c2uJMX5zUn7WmwYzMC9Cgm
-# #watch #sotm2026 Transitous - Free and Open Public transport routing
-https://peertube.openstreetmap.fr/w/8K8K16zj3c81w6pHmgHyE8
-# #watch #sotm2026 The Republic of Maps : Together, let's unlock the power of maps to build democracy
-https://peertube.openstreetmap.fr/w/bsE6C6WpeMb9BdYKECB8e7
-# #watch #sotm2026 1000 ways to kill OpenStreetMap in Ghana and elsewhere in Africa
-https://peertube.openstreetmap.fr/w/1Ej39mcr75AcdR31mALcne
-# #watch #sotm2026 Milan to Paris via Dundee ohsome 2.0 has arrived
-https://peertube.openstreetmap.fr/w/b2TKSrkvBTJoaMg7WsRA6A
-# #watch #sotm2026 Here be Rainbows LGBTQ mapping in OSM
-https://peertube.openstreetmap.fr/w/4TzvQFRmcDjK2xhA8HfMHP
-# #watch #sotm2026 UN Mappers Building Local Capacities and Communities to Support Peace with OpenStreetMap
-https://peertube.openstreetmap.fr/w/1Qt4itimapH2vMKXeVHHiz
-# #watch #sotm2026 CoMaps How to make a community based map navigation app based on OpenStreetMap
-https://peertube.openstreetmap.fr/w/9DGz6jXc2wG93XohZweE8M
 # #watch #sotm2026 Where are my ways
 https://peertube.openstreetmap.fr/w/iXRAPErisVKaHwHP6eEWcM
 # #watch #sotm2026 Lightning Talks IV - 5
@@ -119,6 +87,9 @@ https://peertube.openstreetmap.fr/w/gsSeraLZgig1trnGof6hEH
 https://peertube.openstreetmap.fr/w/fpu3WjBQhJhu3kFFbLYxnC
 
 # queue for later:
+
+# #watch #sotm2026 UN Mappers Building Local Capacities and Communities to Support Peace with OpenStreetMap
+https://peertube.openstreetmap.fr/w/1Qt4itimapH2vMKXeVHHiz
 
 # #watch #sotmeurope2025 2025: fAIr: Community AI-Assisted Mapping for Humanitarian Response
 https://www.youtube.com/watch?v=tyciwFwCvtM

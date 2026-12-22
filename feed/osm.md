@@ -1,5 +1,14 @@
 [notemd]
 
+# #watch #sotm2026 MOTIS (open source routing engine)
+https://peertube.openstreetmap.fr/w/1vwwTXfDGrze3XjhzC2jXD
+
+# #watch #sotm2026 National Mapping and Cadastral agencies (NMCAs) and their relationship with OSM: the example of the German BKG
+https://peertube.openstreetmap.fr/w/jRfbnPG4R9Ndhi3DMBtR7H
+
+# #fosdem2026 #speleologija Cave surveying - GIS with a Z-axis
+https://fosdem.org/2026/schedule/event/WX8XEQ-cave-surveying/
+
 # #sotm2026 SotM 2026 - Interview 14
 Interview with Victor Shcherb (https://x.com/victor_shcherb)
 https://peertube.openstreetmap.fr/w/iXERYeS4YmBqSkCG13Qcvz
