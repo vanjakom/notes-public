@@ -21,24 +21,6 @@ DONE https://fosdem.org/2026/schedule/track/geospatial/
 DONE https://fosdem.org/2026/schedule/track/python/  
 DONE state of the map 2025 20260309 https://www.youtube.com/@StateoftheMapEurope/  
 
-# #watch #sotm2026 Where are my ways
-https://peertube.openstreetmap.fr/w/iXRAPErisVKaHwHP6eEWcM
-# #watch #sotm2026 Lightning Talks IV - 5
-https://peertube.openstreetmap.fr/w/jFTWB2taYjE5S2qgSUBH3E
-# #watch #sotm2026 Lightning Talks IV - 4
-https://peertube.openstreetmap.fr/w/syeq4cma93ATqi6RTx7Gh2
-# #watch #sotm2026 Lightning Talks IV - 3
-https://peertube.openstreetmap.fr/w/6oPiQ79t5gyEmH5yAHYViA
-# #watch #sotm2026 Lightning Talks IV - 2
-https://peertube.openstreetmap.fr/w/8mo5GXJcJFFCVqtb2qcP1n
-# #watch #sotm2026 Lightning Talks IV - 1
-https://peertube.openstreetmap.fr/w/8VexG4XDtBmVug7mnkzg76
-# #watch #sotm2026 Text with a purpose building the image of the world for blind users through structured and c
-https://peertube.openstreetmap.fr/w/iNFzvARW2nS2WPZ7D3Svfo
-# #watch #sotm2026 Tous EGO University mapping project for accessibility
-https://peertube.openstreetmap.fr/w/b6iKuXbwe7CyEQYQRcPb6W
-# #watch #sotm2026 Why do you contribute to OSM
-https://peertube.openstreetmap.fr/w/gdC8XSLpoC4Vujrt8eyGJt
 # #watch #sotm2026 Search and find what you are looking for
 https://peertube.openstreetmap.fr/w/2Joj2hkpqB3Dgoft3NWjbf
 # #watch #sotm2026 Back to the State Of The Map 2026 - Paris

@@ -1,10 +1,13 @@
 [notemd]
 
+# staze.hr
+https://staze.hr/
+
 # MOTIS stands for Modular Open Transportation Information System
 https://github.com/motis-project/motis
 
 # staze.me
-https://staze.me
+https://staze.me/
 
 # “Niskogorci” digitalizuju mrežu planinarskih staza na teritoriji Herceg Novog i Orjena
 https://maja.team/niskogorci-digitalizacija-staza/
